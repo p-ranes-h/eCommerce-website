@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — User-Tracking Module</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="layout-flex">
+    <header class="site-header">
+      <a href="index.html" class="brand">User-Tracking Module</a>
+      <div class="header-search">
+        <input type="search" placeholder="Search..." disabled aria-disabled="true" title="Search on shop page" />
+      </div>
+      <div class="header-actions">
+        <a href="index.html" class="icon-btn" title="Home" aria-label="Back to shop">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+            <polyline points="9 22 9 12 15 12 15 22" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main class="checkout-main">
+      <div id="checkout-empty" class="checkout-empty" hidden>
+        <p>Your cart is empty.</p>
+        <a href="index.html">Return to shop</a>
+      </div>
+
+      <div id="checkout-main-content">
+        <h1 class="page-title">Checkout</h1>
+        <form id="checkout-form" class="checkout-grid">
+          <div class="checkout-section">
+            <h2>Order summary</h2>
+            <div id="order-summary"></div>
+            <div class="order-total">
+              <span>Total</span>
+              <span id="order-total-amount">$0.00</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="checkout-section">
+              <h2>Billing address</h2>
+              <div class="form-group">
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="fullName" type="text" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" required autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="address">Street address</label>
+                <input id="address" name="address" type="text" required autocomplete="street-address" />
+              </div>
+              <div class="form-group">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" required autocomplete="address-level2" />
+              </div>
+              <div class="form-group">
+                <label for="zip">ZIP / Postal code</label>
+                <input id="zip" name="zip" type="text" required autocomplete="postal-code" />
+              </div>
+              <div class="form-group">
+                <label for="country">Country</label>
+                <select id="country" name="country" required autocomplete="country-name">
+                  <option value="">Select country</option>
+                  <option value="US">United States</option>
+                  <option value="IN">India</option>
+                  <option value="GB">United Kingdom</option>
+                  <option value="CA">Canada</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="notes">Order notes (optional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Delivery instructions"></textarea>
+              </div>
+            </div>
+
+            <div class="checkout-section" style="margin-top: 1rem">
+              <h2>Payment</h2>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input type="radio" name="payment" value="card" checked required />
+                  Credit / Debit card
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="payment" value="upi" />
+                  UPI / Digital wallet
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="payment" value="cod" />
+                  Cash on delivery
+                </label>
+              </div>
+              <button type="submit" class="place-order-btn" id="place-order-btn">Place order</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Email: <a href="mailto:support@usertracking.example">support@usertracking.example</a></p>
+          <p>Phone: +1 (555) 010-2030</p>
+        </div>
+        <div class="footer-social">
+          <h4>Follow us</h4>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- <script src="js/tracking.js"></script> -->
+    <script src="js/products.js"></script>
+    <script src="js/format.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
